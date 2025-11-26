@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 3e660c9330ff00041ab6dd3ddd346ed7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - letterPrefab: {fileID: 4892571222988245423, guid: 5b62cda64e2a46e43b8805372efb7eb5, type: 3}
+  - gridParent: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

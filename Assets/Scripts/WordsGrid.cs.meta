@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1620f626e47243147b9b6112743af836
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - currentGameData: {instanceID: 0}
+  - gridSquarePrefab: {instanceID: 0}
+  - alphabetData: {fileID: 11400000, guid: 5079d5171361ebf46b4b6b6da2072e1d, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
